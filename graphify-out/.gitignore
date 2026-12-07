@@ -1,0 +1,5 @@
+# só o grafo e o relatório são versionados; o resto é cache local
+*
+!.gitignore
+!graph.json
+!GRAPH_REPORT.md
